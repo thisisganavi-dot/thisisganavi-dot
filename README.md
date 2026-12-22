@@ -1,5 +1,4 @@
 # G A N A V I
-### Allergic to default.
 
 I design brands, the systems behind them, and the screens and spaces they live in.
 
